@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TikTok Downloader</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header class="header">
+        <h1>📱 TikTok Downloader</h1>
+        <p>Download videos without watermark</p>
+    </header>
+
+    <!-- Input -->
+    <div class="input-box">
+        <input type="text" id="urlInput" placeholder="Paste TikTok video link…">
+        <button id="fetchBtn">Download</button>
+    </div>
+
+    <!-- Loading -->
+    <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <span>Getting video…</span>
+    </div>
+
+    <!-- Error -->
+    <div id="error" class="error hidden">
+        <span id="errorMsg"></span>
+    </div>
+
+    <!-- Preview -->
+    <div id="videoBox" class="video-box hidden">
+        <div class="thumb-wrap">
+            <img id="thumbnail" alt="thumbnail">
+        </div>
+
+        <h3 id="videoTitle"></h3>
+        <div class="meta">
+            <span id="author"></span>
+            <span id="videoId"></span>
+        </div>
+    </div>
+
+    <!-- Download -->
+    <div id="downloadBox" class="download-box hidden">
+        <h4>Select Video Quality</h4>
+
+        <div id="downloadOptions" class="download-options">
+            <!-- buttons injected -->
+        </div>
+    </div>
+
+    <footer class="footer">
+        Free • No watermark • Easy
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
